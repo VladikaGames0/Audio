@@ -1,0 +1,11 @@
+CHECKPOINT left segments=20 time=81.0s
+CHECKPOINT left segments=40 time=141.6s
+CHECKPOINT left segments=60 time=223.6s
+CHECKPOINT left segments=80 time=267.6s
+CHECKPOINT left segments=100 time=307.6s
+CHECKPOINT left segments=120 time=347.6s
+CHECKPOINT left segments=140 time=387.6s
+CHECKPOINT left segments=160 time=429.0s
+CHECKPOINT left segments=180 time=482.8s
+CHECKPOINT left segments=200 time=547.4s
+DONE left segments=213
