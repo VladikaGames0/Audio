@@ -1,0 +1,4 @@
+CHECKPOINT right segments=20 time=95.8s
+CHECKPOINT right segments=40 time=308.1s
+CHECKPOINT right segments=60 time=391.1s
+DONE right segments=63

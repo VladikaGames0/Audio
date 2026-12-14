@@ -1,0 +1,4 @@
+CHECKPOINT left segments=20 time=114.7s
+CHECKPOINT left segments=40 time=331.4s
+CHECKPOINT left segments=60 time=384.4s
+DONE left segments=67
