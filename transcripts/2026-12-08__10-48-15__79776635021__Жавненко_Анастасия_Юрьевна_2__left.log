@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CHECKPOINT left segments=20 time=150.1s
+CHECKPOINT left segments=40 time=225.7s
+CHECKPOINT left segments=60 time=301.5s
+CHECKPOINT left segments=80 time=355.0s
+DONE left segments=86
